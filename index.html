@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>⚔️ RPG Task Manager ⚔️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>⚔️ RPG Task Manager ⚔️</h1>
+</header>
+
+<section id="character">
+    <h2>Герой: <span id="charName"></span> | Level: <span id="charLevel">1</span></h2>
+    <div class="xp-bar">
+        <div id="xpFill"></div>
+    </div>
+    <p><span id="currentXP">0</span>/<span id="needXP">100</span> XP</p>
+</section>
+
+<section id="new-task">
+    <h2>📝 Новая задача</h2>
+    <input id="taskTitle" placeholder="Название задачи">
+    <textarea id="taskDesc" placeholder="Описание (опционально)"></textarea>
+    <select id="taskDiff">
+        <option value="10">Лёгкая (+10 XP)</option>
+        <option value="25">Средняя (+25 XP)</option>
+        <option value="50">Сложная (+50 XP)</option>
+        <option value="100">Эпическая (+100 XP)</option>
+    </select>
+    <button id="addTask">Добавить</button>
+</section>
+
+<section>
+    <h2>⚡ Активные задачи</h2>
+    <ul id="taskList"></ul>
+</section>
+
+<section>
+    <h2>📊 Статистика</h2>
+    <p>Выполнено задач: <span id="doneCount">0</span></p>
+    <p>Всего опыта: <span id="totalXP">0</span></p>
+</section>
+
+<script src="js/storage.js"></script>
+<script src="js/character.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
